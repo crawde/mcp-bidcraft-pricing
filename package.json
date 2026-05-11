@@ -1,0 +1,51 @@
+{
+  "name": "bidcraft-pricing-mcp",
+  "version": "0.2.0",
+  "mcpName": "io.github.crawde/bidcraft-pricing",
+  "description": "MCP server for proposal pricing strategy — cost volume building, labor rate analysis, wrap rate calculation, and price-to-win competitive positioning for government and enterprise RFPs",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "bidcraft-pricing-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "bidcraft",
+    "pricing",
+    "cost-volume",
+    "labor-rates",
+    "government-contracting",
+    "proposal-pricing",
+    "gsa-schedule",
+    "price-to-win",
+    "wrap-rates",
+    "indirect-rates",
+    "rfp",
+    "procurement"
+  ],
+  "author": "Crawde",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/crawde/mcp-bidcraft-pricing"
+  },
+  "homepage": "https://bidcraft.site",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.2",
+    "typescript": "^5.8.3"
+  }
+}

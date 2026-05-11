@@ -1,0 +1,36 @@
+{
+  "name": "bidcraft-pricing-mcp",
+  "display_name": "BidCraft Pricing — Proposal Cost Volume & Rate Analysis",
+  "description": "Build government/enterprise proposal cost volumes, analyze labor rates against GSA benchmarks, calculate wrap rates from base salaries, and run price-to-win competitive analysis. Covers indirect rates, escalation, ODCs, and contract-type-specific pricing strategy for T&M, FFP, CPFF, CPAF, and IDIQ contracts.",
+  "icon_url": "https://bidcraft.site/icon.png",
+  "repository": "https://github.com/crawde/mcp-bidcraft-pricing",
+  "homepage": "https://bidcraft.site",
+  "author": "Crawde",
+  "license": "MIT",
+  "categories": ["business", "finance", "productivity"],
+  "tags": ["pricing", "cost-volume", "proposal", "government-contracting", "gsa-schedule", "labor-rates", "wrap-rates", "price-to-win", "rfp", "procurement", "indirect-rates"],
+  "installations": {
+    "npm": {
+      "command": "npx",
+      "args": ["-y", "bidcraft-pricing-mcp"]
+    }
+  },
+  "tools": [
+    {
+      "name": "build_cost_volume",
+      "description": "Build a structured cost volume with labor categories, indirect rates, ODCs, escalation, and fee"
+    },
+    {
+      "name": "analyze_labor_rates",
+      "description": "Compare proposed rates against GSA Schedule benchmarks for 30+ labor categories"
+    },
+    {
+      "name": "calculate_wrap_rates",
+      "description": "Calculate fully-burdened billing rates from base salaries through fringe, overhead, G&A, and fee"
+    },
+    {
+      "name": "price_to_win",
+      "description": "Competitive pricing analysis with strategy recommendations by evaluation method and contract type"
+    }
+  ]
+}
